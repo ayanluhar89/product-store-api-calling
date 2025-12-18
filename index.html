@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">MyStore</div>
+    <ul class="nav-links">
+      <li>Home</li>
+      <li>About</li>
+      <li>Contact</li>
+      <li>Services</li>
+    </ul>
+  </nav>
+
+  <main id="product-list" class="product-grid"></main>
+
+  <section id="product-view" class="view-page hidden">
+    <button class="back-btn" onclick="goBack()">←Back</button>
+
+    <div class="view-card">
+      <img id="view-img" />
+      <div class="view-info">
+        <h2 id="view-title"></h2>
+        <p id="view-desc"></p>
+        <h3 id="view-price"></h3>
+        <button class="buy-btn">Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+d  <footer class="footer">
+    © 2025 MyStore | All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
